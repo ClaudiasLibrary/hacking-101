@@ -73,6 +73,7 @@ This phase focuses on *reconnaissance* — the art of gathering information abou
   - [Hunter.io](https://hunter.io)
   - [HaveIBeenPwned](https://haveibeenpwned.com)
   - [Pipl](https://pipl.com) *(some features paid)*
+  - [UserSearch](https://usersearch.com/) - Username, email and phone research with premium data sources integrated in one platform. Some username searches need no account; full access requires an account and premium data is paid. Corroborate matches before associating accounts with a person.
 - LinkedIn scraping & employee discovery
 - Social media recon
 - Google Dorking for specific info
